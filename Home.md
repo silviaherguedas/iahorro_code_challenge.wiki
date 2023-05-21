@@ -1,4 +1,4 @@
-* [Definición de los EndPoints](silviaherguedas/iahorro_code_challenge/wiki/Definici%C3%B3n-de-los-EndPoints)
+* [Definición de los EndPoints](https://github.com/silviaherguedas/iahorro_code_challenge/wiki/Definici%C3%B3n-de-los-EndPoints)
 * Refactorización
   * Información general
   * Lógica de negocio aplicada a LeadScoringService
