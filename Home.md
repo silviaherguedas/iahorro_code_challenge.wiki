@@ -1,4 +1,4 @@
-* Definición de los EndPoints
+* [Definición de los EndPoints](/Definici%C3%B3n-de-los-EndPoints]
 * Refactorización
   * Información general
   * Lógica de negocio aplicada a LeadScoringService
