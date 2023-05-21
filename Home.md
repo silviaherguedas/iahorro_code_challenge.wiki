@@ -1,16 +1,16 @@
 * [Definición de los EndPoints](https://github.com/silviaherguedas/iahorro_code_challenge/wiki/Definici%C3%B3n-de-los-EndPoints)
-* Refactorización
-  * Información general
-  * Lógica de negocio aplicada a LeadScoringService
-  * Definición de la estructura
-    * Controller
-      * Request
-      * Resources
-      * Response
-    * Service
-    * Repositories
-  * Modelo de datos
-* Test
-* Paquetes externos utilizados
-* Principios de Clean Code utilizados
-* Posibles mejoras
+* [Refactorización](https://github.com/silviaherguedas/iahorro_code_challenge/wiki/Refactorizaci%C3%B3n)
+  * [Información general](https://github.com/silviaherguedas/iahorro_code_challenge/wiki/Refactorizaci%C3%B3n#informaci%C3%B3n-general)
+  * [Lógica de negocio aplicada a LeadScoringService](https://github.com/silviaherguedas/iahorro_code_challenge/wiki/Refactorizaci%C3%B3n#l%C3%B3gica-de-negocio-aplicada-a-leadscoringservice)
+  * [Definición de la estructura](https://github.com/silviaherguedas/iahorro_code_challenge/wiki/Refactorizaci%C3%B3n#definici%C3%B3n-de-la-estructura)
+    * [Controller](https://github.com/silviaherguedas/iahorro_code_challenge/wiki/Refactorizaci%C3%B3n#controller)
+      * [Request](https://github.com/silviaherguedas/iahorro_code_challenge/wiki/Refactorizaci%C3%B3n#request)
+      * [Resources](https://github.com/silviaherguedas/iahorro_code_challenge/wiki/Refactorizaci%C3%B3n#resources)
+      * [Response](https://github.com/silviaherguedas/iahorro_code_challenge/wiki/Refactorizaci%C3%B3n#response)
+    * [Service](https://github.com/silviaherguedas/iahorro_code_challenge/wiki/Refactorizaci%C3%B3n#service)
+    * [Repositories](https://github.com/silviaherguedas/iahorro_code_challenge/wiki/Refactorizaci%C3%B3n#repository)
+  * [Modelo de datos](https://github.com/silviaherguedas/iahorro_code_challenge/wiki/Refactorizaci%C3%B3n#modelo-de-datos)
+* [Test]()
+* [Paquetes externos utilizados]()
+* [Principios de Clean Code utilizados]()
+* [Posibles mejoras]()
