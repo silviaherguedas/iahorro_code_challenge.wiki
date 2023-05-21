@@ -1,0 +1,16 @@
+* Definición de los EndPoints
+* Refactorización
+  * Información general
+  * Lógica de negocio aplicada a LeadScoringService
+  * Definición de la estructura
+    * Controller
+      * Request
+      * Resources
+      * Response
+    * Service
+    * Repositories
+  * Modelo de datos
+* Test
+* Paquetes externos utilizados
+* Principios de Clean Code utilizados
+* Posibles mejoras
